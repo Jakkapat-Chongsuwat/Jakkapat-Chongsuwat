@@ -9,9 +9,9 @@ I'm a software engineer and team lead in Bangkok. I build AI apps.
 **My own project**
 
 - [Homunculy](https://github.com/Jakkapat-Chongsuwat/homunculy)
-  is an AI companion that remembers earlier conversations,
-  searches documents and speaks. I built it with Python,
-  LangGraph, FastAPI and Pinecone.
+  is an AI companion that remembers earlier conversations
+  and answers on LINE. I built it with Python, LangGraph
+  and FastAPI.
 
 **Before this**
 
