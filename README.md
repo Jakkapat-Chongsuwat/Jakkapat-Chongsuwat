@@ -1,4 +1,4 @@
-I'm a software engineer and team lead in Bangkok. I build AI apps.
+I'm a full stack developer and team lead in Bangkok. I build AI apps.
 
 **Now**
 
